@@ -3,6 +3,13 @@
    ========================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
+  // Inject Favicon dynamically across all pages
+  const faviconLink = document.createElement('link');
+  faviconLink.rel = 'icon';
+  faviconLink.type = 'image/svg+xml';
+  faviconLink.href = "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%231e3a8a'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='60' font-weight='bold' font-family='sans-serif'>S</text></svg>";
+  document.head.appendChild(faviconLink);
+
   // Clean Text-Only Logo Rendering across all pages
   document.querySelectorAll('.logo').forEach(logoEl => {
     const href = logoEl.getAttribute('href') || 'index.html';
