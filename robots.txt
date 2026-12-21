@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://syedatech.com/sitemap.xml
