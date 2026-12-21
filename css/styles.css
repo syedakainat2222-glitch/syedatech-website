@@ -187,6 +187,11 @@ img {
   letter-spacing: -0.02em;
 }
 
+.logo-text {
+  display: inline-flex;
+  align-items: center;
+}
+
 .logo-icon {
   width: 36px;
   height: 36px;
