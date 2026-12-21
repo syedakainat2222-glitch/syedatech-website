@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Data Extractor for Ali Express - SyedaTech Chrome Extension</title>
-  <meta name="description" content="Harvest dropshipping product details, image galleries, customer feedback, and variant prices from AliExpress.">
+  <meta name="description" content="Harvest dropshipping product details, image galleries, customer feedback, and variant prices from AliExpress into CSV/Excel.">
   <link rel="canonical" href="https://syedatech.com/aliexpress-extractor.html">
   <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -12,7 +12,7 @@
   <div class="container" style="padding-top: 0.75rem;"><div class="adsense-placeholder adsense-header-space">AdSense Ad Space Here</div></div>
   <header class="site-header">
     <div class="container nav-container">
-      <a href="index.html" class="logo"><div class="logo-icon">S</div>Syeda<span class="tech">Tech</span></a>
+      <a href="index.html" class="logo"><div class="logo-icon">S</div><span class="logo-text">Syeda<span class="tech">Tech</span></span></a>
       <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">☰</button>
       <nav class="nav-menu" id="navMenu">
         <a href="index.html" class="nav-link">Home</a>
@@ -50,17 +50,35 @@
     <div class="container">
       <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 3rem;">
         <div>
-          <h2 style="font-size: 1.75rem; font-weight: 800; color: var(--dark); margin-bottom: 1rem;">AliExpress Dropshipping Product Research</h2>
-          <p style="font-size: 1.05rem; color: var(--gray-text); line-height: 1.7; margin-bottom: 1.5rem;">
-            The <strong>Data Extractor for Ali Express</strong> Chrome extension helps dropshippers scrape product variants, pricing options, and image URLs to build store catalogs fast.
+          <h2 style="font-size: 1.75rem; font-weight: 800; color: var(--dark); margin-bottom: 1rem;">AliExpress Dropshipping Product Research & Catalog Building</h2>
+          <p style="font-size: 1.05rem; color: var(--gray-text); line-height: 1.7; margin-bottom: 1.25rem;">
+            AliExpress is the primary sourcing destination for thousands of global dropshippers and e-commerce entrepreneurs looking to launch trending items with minimal inventory overhead. Sourcing profitable winning products requires analyzing supplier shipping options, evaluating product variations, and harvesting high-resolution image galleries for store creation.
           </p>
+          <p style="font-size: 1.05rem; color: var(--gray-text); line-height: 1.7; margin-bottom: 1.5rem;">
+            The <strong>Data Extractor for Ali Express</strong> Chrome extension automates the tedious task of manual product research by extracting pricing tiers, product descriptions, variant details, and buyer feedback directly into clean CSV spreadsheets. This allows online store owners to populate their Shopify or WooCommerce stores in record time.
+          </p>
+          <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--dark); margin: 2rem 0 1rem;">Key Features & Capabilities</h3>
+          <ul style="display: flex; flex-direction: column; gap: 0.85rem; margin-bottom: 2rem;">
+            <li class="feature-item" style="font-size: 1rem;"><strong>Product Variant Extraction:</strong> Harvest size, color, and tier pricing variations.</li>
+            <li class="feature-item" style="font-size: 1rem;"><strong>High-Res Image URL Harvesting:</strong> Export image galleries directly into spreadsheet columns.</li>
+            <li class="feature-item" style="font-size: 1rem;"><strong>Customer Feedback Mining:</strong> Download customer reviews and rating breakdowns.</li>
+            <li class="feature-item" style="font-size: 1rem;"><strong>Instant CSV Export:</strong> Format data for seamless import into e-commerce stores.</li>
+          </ul>
+          <h3 style="font-size: 1.35rem; font-weight: 700; color: var(--dark); margin: 2rem 0 1rem;">How It Works</h3>
+          <ol style="margin-left: 1.5rem; color: var(--gray-text); font-size: 1rem; line-height: 1.8; margin-bottom: 2rem;">
+            <li>Install the extension from the Chrome Web Store.</li>
+            <li>Open AliExpress and browse any product search page or supplier catalog.</li>
+            <li>Click the SyedaTech extension icon in your browser and click "Start Extraction".</li>
+            <li>Download your formatted CSV spreadsheet of product specs and images.</li>
+          </ol>
         </div>
         <div>
           <div style="background: #ffffff; border: 1px solid var(--border-color); border-radius: 16px; padding: 1.75rem; box-shadow: var(--shadow-sm); position: sticky; top: 90px;">
-            <h4 style="font-size: 1.1rem; font-weight: 700; color: var(--dark); margin-bottom: 1rem;">Tool Summary</h4>
+            <h4 style="font-size: 1.1rem; font-weight: 700; color: var(--dark); margin-bottom: 1rem; border-bottom: 2px solid #f1f5f9; padding-bottom: 0.5rem;">Tool Summary</h4>
             <div style="display: flex; flex-direction: column; gap: 0.85rem; font-size: 0.9rem; color: var(--gray-text);">
               <div><strong>Name:</strong> Data Extractor for Ali Express</div>
               <div><strong>Version:</strong> v1.0.0</div>
+              <div><strong>Category:</strong> Dropshipping Tool</div>
             </div>
             <a href="https://chromewebstore.google.com/detail/data-extractor-for-ali-ex/ndclfaffabdohmecinenjcipcciaojeb?authuser=1&hl=en" target="_blank" class="btn btn-primary btn-full" style="margin-top: 1.5rem;">Install Extension Free</a>
           </div>
@@ -72,7 +90,7 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-brand"><a href="index.html" class="logo"><div class="logo-icon">S</div>Syeda<span class="tech">Tech</span></a><p>Building fast, reliable Chrome extensions for sellers and creators.</p></div>
+        <div class="footer-brand"><a href="index.html" class="logo"><div class="logo-icon">S</div><span class="logo-text">Syeda<span class="tech">Tech</span></span></a><p>Building fast, reliable Chrome extensions for sellers and creators.</p></div>
         <div><h4 class="footer-heading">Quick Links</h4><div class="footer-links"><a href="index.html">Home</a><a href="tools.html">All Extensions</a><a href="blog.html">Blog</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></div>
         <div><h4 class="footer-heading">Legal</h4><div class="footer-links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div></div>
       </div>
