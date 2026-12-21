@@ -23,6 +23,12 @@
   --max-width: 1200px;
 }
 
+/* Temporary Hiding per User Request (Can be re-enabled later) */
+.adsense-placeholder,
+.affiliate-box {
+  display: none !important;
+}
+
 /* Reset & Global Base */
 *, *::before, *::after {
   box-sizing: border-box;
